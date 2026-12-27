@@ -1,0 +1,9 @@
+C:\Users\Konstantin\source\repos\DichotomyMethod\theCoordinateDescentMethod\obj\Debug\theCoordinateDescentMethod.csproj.AssemblyReference.cache
+C:\Users\Konstantin\source\repos\DichotomyMethod\theCoordinateDescentMethod\obj\Debug\theCoordinateDescentMethod.Properties.Resources.resources
+C:\Users\Konstantin\source\repos\DichotomyMethod\theCoordinateDescentMethod\obj\Debug\theCoordinateDescentMethod.csproj.GenerateResource.cache
+C:\Users\Konstantin\source\repos\DichotomyMethod\theCoordinateDescentMethod\obj\Debug\theCoordinateDescentMethod.csproj.CoreCompileInputs.cache
+C:\Users\Konstantin\source\repos\DichotomyMethod\theCoordinateDescentMethod\bin\Debug\theCoordinateDescentMethod.exe.config
+C:\Users\Konstantin\source\repos\DichotomyMethod\theCoordinateDescentMethod\bin\Debug\theCoordinateDescentMethod.exe
+C:\Users\Konstantin\source\repos\DichotomyMethod\theCoordinateDescentMethod\bin\Debug\theCoordinateDescentMethod.pdb
+C:\Users\Konstantin\source\repos\DichotomyMethod\theCoordinateDescentMethod\obj\Debug\theCoordinateDescentMethod.exe
+C:\Users\Konstantin\source\repos\DichotomyMethod\theCoordinateDescentMethod\obj\Debug\theCoordinateDescentMethod.pdb
